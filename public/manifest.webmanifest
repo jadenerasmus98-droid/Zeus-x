@@ -1,0 +1,17 @@
+{
+  "name": "ZEUS X — Gold Trading Intelligence",
+  "short_name": "ZEUS X",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08090e",
+  "theme_color": "#08090e",
+  "description": "ZEUS X gold trading command centre",
+  "icons": [
+    {
+      "src": "/zeus-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
